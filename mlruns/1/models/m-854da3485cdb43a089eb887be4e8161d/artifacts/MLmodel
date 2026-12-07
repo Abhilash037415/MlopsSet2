@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/grggg/Downloads/employee_attrition_mlops/mlruns/1/models/m-854da3485cdb43a089eb887be4e8161d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.6
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-854da3485cdb43a089eb887be4e8161d
+model_size_bytes: 4200
+model_uuid: m-854da3485cdb43a089eb887be4e8161d
+prompts: null
+run_id: b2ac2688f96b48fdaf2d41bf2e03c9e9
+utc_time_created: '2026-12-07 03:47:40.438104'
